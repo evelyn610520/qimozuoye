@@ -1,0 +1,20 @@
+{
+  "schema": "isad-classflow-classroom/v1",
+  "date": "2026-12-22",
+  "room": "ISAD-TEST",
+  "exported_at": "2026-12-22T10:30:00Z",
+  "commit_frequency": "每课时结束后提交一次；同一天多课时按 -2/-3 序号区分",
+  "privacy": "学号脱敏保留后4位；questions 不含 answer_index；answers 不含学号；不含 PAT 与教师口令",
+  "field_spec": {
+    "roster.json": "序号,学号脱敏,姓名,专业,状态,备注",
+    "danmaku.json": "id,room,content,nickname,visible,created_at",
+    "questions.json": "id,room,stem,options,published,created_at",
+    "answers.json": "id,question_id,display_name,choice,created_at"
+  },
+  "checksums": {
+    "roster.json": "2787b2f3b1bf22e0",
+    "danmaku.json": "01f336a28d821aed",
+    "questions.json": "facebd6f678d5fef",
+    "answers.json": "318f47b3f309618a"
+  }
+}

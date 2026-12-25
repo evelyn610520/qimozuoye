@@ -1,0 +1,5 @@
+/* A1 名单预览校验高亮样式 · 追加到 style.css 末尾 ClassFlow 段 */
+.cf-row-invalid td { background: #fff0f0; color: #a11; }
+.cf-row-invalid td.cf-row-flag { color: #c33; font-size: 12px; white-space: nowrap; }
+.cf-row-flag { color: #666; font-size: 12px; }
+.cf-preview-table th:last-child { white-space: nowrap; }

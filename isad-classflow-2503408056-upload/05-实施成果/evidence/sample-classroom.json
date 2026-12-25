@@ -1,0 +1,19 @@
+{
+  "schema": "isad-classflow-classroom/v1",
+  "date": "2026-12-22",
+  "room": "ISAD-TEST",
+  "exported_at": "2026-12-22T10:30:00Z",
+  "roster": [
+    {"序号": 1, "学号": "20240101", "姓名": "张三", "专业": "信息资源管理", "状态": "正常", "备注": ""},
+    {"序号": 2, "学号": "20240102", "姓名": "李四", "专业": "", "状态": "请假", "备注": "病假"}
+  ],
+  "danmaku": [
+    {"id": 1, "room": "ISAD-TEST", "content": "老师好", "nickname": "张三", "visible": true, "created_at": "2026-12-22T10:05:00Z"}
+  ],
+  "questions": [
+    {"id": 1, "room": "ISAD-TEST", "stem": "需求分析的核心产出是？", "options": ["需求规格说明书", "项目计划", "测试报告", "用户手册"], "answer_index": 0, "published": true, "created_at": "2026-12-22T10:10:00Z"}
+  ],
+  "answers": [
+    {"id": 1, "question_id": 1, "display_name": "张三", "choice": 0, "created_at": "2026-12-22T10:12:00Z"}
+  ]
+}

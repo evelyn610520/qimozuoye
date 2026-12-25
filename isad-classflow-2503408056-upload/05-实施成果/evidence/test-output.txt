@@ -1,0 +1,60 @@
+PASS | A1-1 有效行数=3 | expected=3 actual=3
+PASS | A1-2 跳过行数=2（重复+非法） | expected=2 actual=2
+PASS | A1-3 重复学号定位第2行 | expected=2 actual=2
+PASS | A1-4 非法学号定位第3行 | expected=3 actual=3
+PASS | A1-5 专业缺省填「未填写」 | expected="未填写" actual="未填写"
+PASS | A1-6 专业缺省在预览标注
+PASS | A1-7 追加模式识别存量重复 | expected=2 actual=2
+PASS | A1-8 8位学号合法 | expected=true actual=true
+PASS | A1-9 12位学号合法 | expected=true actual=true
+PASS | A1-10 7位学号非法 | expected=false actual=false
+PASS | A1-11 13位学号非法 | expected=false actual=false
+PASS | A2-1 首次指纹未见过 | expected=false actual=false
+PASS | A2-2 重复指纹被去重 | expected=true actual=true
+PASS | A2-3 不同昵称不误判 | expected=false actual=false
+PASS | A2-4 不同内容不误判 | expected=false actual=false
+PASS | A2-5 弹幕指纹口径
+PASS | A5-1 学号脱敏保留后4位 | expected="****0101" actual="****0101"
+PASS | A5-2 4位学号边界 | expected="1234" actual="1234"
+PASS | A5-3 生成 roster.json
+PASS | A5-4 生成 manifest.json
+PASS | A5-5 入仓名单学号已脱敏 | expected="****0101" actual="****0101"
+PASS | A5-6 入仓专业缺省规范 | expected="未填写" actual="未填写"
+PASS | A5-7 题目文件不含正确答案（列级权限保持）
+PASS | A5-8 同日冲突追加序号，不覆盖
+PASS | F2-1 按昵称去重后有效答卷=3 | expected=3 actual=3
+PASS | F2-2 去除重复答卷=1 | expected=1 actual=1
+PASS | F2-3 随机点名可复现（同输入同输出）
+PASS | F2-4 点名人数正确 | expected=3 actual=3
+PASS | F2-5 点名无重复人员 | expected=3 actual=3
+PASS | F2-6 点名结果来自名单
+PASS | F2-7 不同日期产生不同序列（种子含日期）
+PASS | F2-8 统计有效答卷总数=3 | expected=3 actual=3
+PASS | F2-9 选项C人数=1 | expected=1 actual=1
+PASS | F2-10 正确人数=1 | expected=1 actual=1
+PASS | F2-11 正确率=33% | expected=33 actual=33
+PASS | F2-12 无作答时 empty=true | expected=true actual=true
+PASS | F2-13 无作答时正确率=0不报错 | expected=0 actual=0
+PASS | F2-14 CSV 表头正确
+PASS | F2-15 CSV 含正确率行
+PASS | F2-16 CSV 行数完整
+PASS | TQ-11 从 ch03.html 识别章节=3 | expected=3 actual=3
+PASS | TQ-12 第3章内置2道真实题库题
+PASS | TQ-13 覆盖全部9章题库
+PASS | TQ-14 答对判定正确 | expected=true actual=true
+PASS | TQ-15 首答非重复 | expected=false actual=false
+PASS | TQ-16 重复作答被识别 | expected=true actual=true
+PASS | TQ-17 重复作答保留首答 | expected=2 actual=2
+PASS | TQ-18 题目含解析
+PASS | REG-1 CSV 名单解析 | expected=2 actual=2
+PASS | REG-2 列映射猜测 | expected=0 actual=0
+PASS | REG-3 JSON 名单解析 | expected=1 actual=1
+PASS | REG-4 rosterJson 生成
+PASS | REG-5 云端接口保留 | expected="function" actual="function"
+PASS | A2-6 连续失败3次触发降级且仅一次 | expected=1 actual=1
+PASS | A2-7 降级后停止空转 | expected=true actual=true
+PASS | A2-8 失败计数被记录
+PASS | A2-9 窗口可见时补拉一次 | initial=1 after=2
+PASS | A2-10 停止后移除可见性监听，无定时器叠加 | expected=0 actual=0
+=== 汇总 ===
+通过: 58 / 失败: 0 / 总计: 58

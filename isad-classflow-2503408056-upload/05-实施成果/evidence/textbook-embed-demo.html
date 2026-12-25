@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方向4 教材内嵌随堂测 · 实测样例（第3章）</title>
+<link rel="stylesheet" href="../textbook-quiz.css">
+<style>
+body{font:15px/1.8 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:900px;margin:24px auto;padding:0 18px;color:#1f2937}
+.part.p3{font-size:20px;border-left:4px solid #2563eb;padding-left:12px;margin-top:28px}
+.note{color:#64748b;font-size:13px}
+</style>
+</head>
+<body data-chapter="3">
+<h1>第 3 章 系统需求分析 <span class="note">（方向4 嵌入实测样例）</span></h1>
+<p>本样例模拟 <code>html教材/ch03.html</code> 的「练习思考」区，验证随堂测内嵌与 app.js / classflow.js 的兼容关系。</p>
+
+<h2 class="part p3">练习思考</h2>
+<p>以下为教材原有的前沿文献、案例分析与本章小结（此处省略）。随堂测组件自动挂载于本标题之后，做到「读到哪、练到哪」。</p>
+
+<!-- 模拟教材既有脚本加载顺序，验证不冲突 -->
+<script src="./base/app.js"></script>
+<script src="./base/classflow-cloud.js"></script>
+<script src="./base/classflow.js"></script>
+<!-- 方向4 新增：仅追加一行脚本 + 一行样式即可嵌入 -->
+<script src="../textbook-quiz.js"></script>
+</body>
+</html>
